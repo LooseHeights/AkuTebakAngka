@@ -4,10 +4,10 @@ Game tebak angka berbasis terminal/konsol yang dibuat menggunakan bahasa pemrogr
 
 ## ✨ Fitur Utama
 * **4 Tingkat Kesulitan:**
-  * **Easy:** Angka `1 - 50` (10 Nyawa | Skor 1x)
-  * **Medium:** Angka `1 - 100` (8 Nyawa | Skor 2x)
-  * **Hard:** Angka `1 - 500` (9 Nyawa | Skor 4x)
-  * **Impossible:** Angka `1 - 1000` (7 Nyawa | Skor 6x)
+  * **Easy:** Angka `1 - 50` (10 Nyawa | Skor 1x, bukan keseluruhan)
+  * **Medium:** Angka `1 - 100` (8 Nyawa | Skor 2x, bukan keseluruhan)
+  * **Hard:** Angka `1 - 500` (9 Nyawa | Skor 4x, bukan keseluruhan)
+  * **Impossible:** Angka `1 - 1000` (7 Nyawa | Skor 6x, bukan keseluruhan)
 * **Sistem Skor & Highscore:** Menghitung poin berdasarkan sisa nyawa dan tingkat kesulitan, lengkap dengan bonus tebakan pertama.
 * **Validasi Input:** Anti *crash* jika tidak sengaja memasukkan huruf atau karakter selain angka.
 * **Auto-Close Countdown:** Hitung mundur 5 detik otomatis saat keluar dari permainan.
